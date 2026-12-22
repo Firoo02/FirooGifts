@@ -4,8 +4,6 @@
 
 **[⬇ Download for Windows](https://github.com/Firoo02/FirooGifts/releases/latest/download/FirooGifts_Setup.exe)** · **[🌐 Website](https://firoogifts.pages.dev/)** · 3-day free trial, all features, no card.
 
-> 🔥 **BLACK FRIDAY — 80% OFF the yearly plan**, for the first **100** subscribers, **until 12-12-2026**.
-
 Every gift, like and follow on your TikTok LIVE presses a key in your game, instantly. Add pro overlays for OBS and TikTok LIVE Studio. Set up in minutes.
 
 ## What you get
@@ -38,9 +36,8 @@ Every gift, like and follow on your TikTok LIVE presses a key in your game, inst
 |---|---|---|
 | **3-day trial** | **Free** | every feature, starts on first run |
 | **Monthly** | **300 EGP / month** | no commitment |
-| **Yearly** ⭐ | ~~2500~~ **500 EGP / year** (**80% off**) | about 42 EGP / month · 86% cheaper than 12 monthly payments |
+| **Yearly** ⭐ | **500 EGP / year** | about 42 EGP / month · 86% cheaper than 12 monthly payments |
 
-**Black Friday offer:** 80% off yearly · first 100 subscribers · **ends 12-12-2026**.
 **Free forever:** the *Top Likes* and *Fireworks* overlays keep working after the trial, with no key.
 Need several PCs (for example 3)? Ask for a multi-device key. Every key is tied to your device(s).
 
@@ -49,6 +46,12 @@ Need several PCs (for example 3)? Ask for a multi-device key. Every key is tied 
 Open the app → **Subscribe** → send us your device number → paste the key we send back. Renewals use the same key.
 
 💬 **[WhatsApp](https://wa.me/201551742673)** · 🎧 **[Discord](https://firoogifts.pages.dev/#contact)** · 🎵 **[TikTok](https://www.tiktok.com/@firoogames)**
+
+## Overlay not showing?
+
+1. Open Firoo Gifts first, then OBS, on the **same PC**. The links work only on the PC the program runs on.
+2. In the app: **Overlays → Check overlay**. It tells you what is wrong.
+3. Source still empty in OBS: right-click it → **Refresh**.
 
 ## Notes
 
@@ -62,8 +65,6 @@ Open the app → **Subscribe** → send us your device number → paste the key 
 # Firoo Gifts — حوّل هدايا لايف تيك توك لأحداث حقيقية جوه اللعبة
 
 **[⬇ حمّل للويندوز](https://github.com/Firoo02/FirooGifts/releases/latest/download/FirooGifts_Setup.exe)** · **[🌐 الموقع](https://firoogifts.pages.dev/)** · تجربة مجانية 3 أيام بكل المميزات، من غير كارت.
-
-> 🔥 **بلاك فرايداي — خصم 80% على الاشتراك السنوي** لأول **100** مشترك، **لحد 12-12-2026**.
 
 كل هدية ولايك وفولو في لايفك بيضغط زرار في لعبتك فورًا. وكمان أوفرلايز احترافية لـ OBS و TikTok LIVE Studio.
 
@@ -97,11 +98,16 @@ Open the app → **Subscribe** → send us your device number → paste the key 
 |---|---|---|
 | **تجربة 3 أيام** | **مجانًا** | كل المميزات، بتبدأ من أول تشغيل |
 | **شهري** | **300 جنيه / شهر** | من غير التزام |
-| **سنوي** ⭐ | ~~2500~~ **500 جنيه / سنة** (**خصم 80%**) | حوالي 42 جنيه في الشهر · أرخص 86% من 12 شهر |
+| **سنوي** ⭐ | **500 جنيه / سنة** | حوالي 42 جنيه في الشهر · أرخص 86% من 12 شهر |
 
-**عرض بلاك فرايداي:** خصم 80% على السنوي · لأول 100 مشترك · **بينتهي 12-12-2026**.
 **مجاني دايمًا:** أوفرلايز *توب اللايكات* و*الألعاب النارية* بتفضل شغالة بعد التجربة من غير مفتاح.
 محتاجه على أكتر من جهاز (مثلًا 3)؟ اطلب كود لعدة أجهزة. كل كود مربوط بجهازك/أجهزتك.
+
+## الأوفرلاي مش ظاهر؟
+
+1. افتح Firoo Gifts الأول وبعده OBS، على **نفس الجهاز**. الروابط بتشتغل بس على الجهاز اللي البرنامج مفتوح عليه.
+2. من البرنامج: **أوفرلايز ← فحص الأوفرلاي**، وهيقولك المشكلة فين.
+3. لو المصدر لسه فاضي في OBS: كليك يمين عليه ← **Refresh**.
 
 ## الاشتراك
 
