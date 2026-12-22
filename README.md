@@ -35,8 +35,11 @@ Every gift, like and follow on your TikTok LIVE presses a key in your game, inst
 | Plan | Price | Notes |
 |---|---|---|
 | **3-day trial** | **Free** | every feature, starts on first run |
-| **Monthly** | **300 EGP / month** | no commitment |
-| **Yearly** ⭐ | **500 EGP / year** | about 42 EGP / month · 86% cheaper than 12 monthly payments |
+| **Monthly** | **$7 / month** | no commitment, without the FIROO games |
+| **Yearly** ⭐ | **$50 / year** | includes installation, setup and a course on using the program · 40% cheaper than 12 monthly payments · without the FIROO games |
+| **VIP** 👑 | **$150 / year** (yearly only) | includes everything: all features, all FIROO games and new ones, installation, setup and the course |
+
+In Egypt you can pay in EGP: ask for the amount on WhatsApp.
 
 **Free forever:** the *Top Likes* and *Fireworks* overlays keep working after the trial, with no key.
 Need several PCs (for example 3)? Ask for a multi-device key. Every key is tied to your device(s).
@@ -97,8 +100,11 @@ Open the app → **Subscribe** → send us your device number → paste the key 
 | الباقة | السعر | ملاحظات |
 |---|---|---|
 | **تجربة 3 أيام** | **مجانًا** | كل المميزات، بتبدأ من أول تشغيل |
-| **شهري** | **300 جنيه / شهر** | من غير التزام |
-| **سنوي** ⭐ | **500 جنيه / سنة** | حوالي 42 جنيه في الشهر · أرخص 86% من 12 شهر |
+| **شهري** | **7$ / شهر** | من غير التزام، من غير ألعاب FIROO |
+| **سنوي** ⭐ | **50$ / سنة** | يشمل تثبيت البرنامج وعمل الإعدادات وكورس تعليم البرنامج · أرخص 40% من 12 شهر · من غير ألعاب FIROO |
+| **VIP** 👑 | **150$ / سنة** (سنوي فقط) | يشمل كل شيء: كل المميزات، كل ألعاب FIROO والجديد منها، التثبيت والإعدادات والكورس |
+
+في مصر تقدر تدفع بالجنيه: اسأل عن المبلغ على واتساب.
 
 **مجاني دايمًا:** أوفرلايز *توب اللايكات* و*الألعاب النارية* بتفضل شغالة بعد التجربة من غير مفتاح.
 محتاجه على أكتر من جهاز (مثلًا 3)؟ اطلب كود لعدة أجهزة. كل كود مربوط بجهازك/أجهزتك.
