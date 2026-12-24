@@ -6,10 +6,18 @@
 
 Every gift, like and follow on your TikTok LIVE presses a key in your game, instantly. Add pro overlays for OBS and TikTok LIVE Studio. Set up in minutes.
 
+## New in 1.0.7
+
+- **New Year mode:** every overlay in three looks (red and green, gold, ice), drawn from scratch, with trees, lights, snow and presents. One press, same links.
+- **Firooly alerts**, **thank-you GIFs**, a **redesigned gift guide**, and **team score from your phone**.
+- **New VIP games:** Sketch Live, and Battle Firoo and Stair Race on Roblox.
+
+[See it moving on the website](https://firoogifts.pages.dev/#newyear) · [All release notes](https://firoogifts.pages.dev/releases/)
+
 ## What you get
 
 - 🎮 **Game Integrations** — map any gift or event (gift, like, follow, share, comment, join) to a key press in any game that reads the keyboard. Fair queue: a big combo never blocks the rest.
-- 📺 **Interactive Overlays — 10 of them, all included.** One link each for OBS or TikTok LIVE Studio, fully animated and editable (every preview on the website is a real animated recording):
+- 📺 **Interactive Overlays — 12 of them, all included.** One link each for OBS or TikTok LIVE Studio, fully animated and editable (every preview on the website is a real animated recording):
   1. 🎬 **Gift Videos**: plays your video in OBS when a gift arrives, with the supporter's name
   2. 🏆 **Top 3 Supporters**: animated podium with live coin totals
   3. ❤ **Top Likes** *(free forever)*: live likes leaderboard
@@ -21,9 +29,8 @@ Every gift, like and follow on your TikTok LIVE presses a key in your game, inst
   9. 🎆 **Fireworks** *(free forever)*: every gift launches fireworks sized by its value
   10. ⚔ **Team Score**: two-team battle bar, 2 designs
 
-  ➕ **More overlays coming soon**, delivered with the free automatic updates.
-
-  **Gift Guide comes in 11 styles:** classic list, helpers vs saboteurs (side by side), helpers only, saboteurs only, both in one link, text under the picture, no background, left side, compact, gifts + events, and auto pages.
+  11. **Firooly alerts**: a 3D anime cut-in with the viewer's name
+  12. **Thank-you GIFs**: for new followers and big likers
 - ⚡ **Auto-connect** — go LIVE and it connects by itself.
 - 🗂 **A profile for every game** — switch in one click, import / export / duplicate.
 - 🎁 **Gift Guide** — shows viewers which gift triggers what, updates the moment you edit a profile.
@@ -71,10 +78,18 @@ Open the app → **Subscribe** → send us your device number → paste the key 
 
 كل هدية ولايك وفولو في لايفك بيضغط زرار في لعبتك فورًا. وكمان أوفرلايز احترافية لـ OBS و TikTok LIVE Studio.
 
+## الجديد في 1.0.7
+
+- **مود New Year:** كل الأوفرلايز بـ 3 أشكال (أحمر وأخضر، ودهبي، وتلج) مرسومة من الصفر، بشجر ونور وتلج وصناديق هدايا. دوسة واحدة ونفس الروابط.
+- **أليرتات Firooly**، و**GIFs الشكر**، و**دليل هدايا بشكل جديد**، و**سكور الفرق من موبايلك**.
+- **ألعاب VIP جديدة:** رسام الشارع، و Battle Firoo وسباق السلالم على روبلكس.
+
+[شوفهم بيتحركوا على الموقع](https://firoogifts.pages.dev/ar/#newyear) · [كل الإصدارات](https://firoogifts.pages.dev/ar/releases/)
+
 ## المميزات
 
 - 🎮 **ربط الألعاب:** اربط أي هدية أو حدث بضغطة زرار في أي لعبة بتقرا الكيبورد. الكومبو الكبير مش بيعطّل الباقي.
-- 📺 **أوفرلايز تفاعلية: 10 أوفرلايز كلها مشمولة.** رابط لكل واحد لـ OBS أو TikTok LIVE Studio، متحركة وقابلة للتعديل:
+- 📺 **أوفرلايز تفاعلية: 12 أوفرلاي كلهم مشمولين.** رابط لكل واحد لـ OBS أو TikTok LIVE Studio، متحركة وقابلة للتعديل:
   1. 🎬 **فيديوهات الهدايا**: بتشغّل الفيديو بتاعك في OBS أول ما هدية توصل مع اسم الداعم
   2. 🏆 **توب 3 الداعمين**: منصة متحركة بإجمالي الكوينز
   3. ❤ **توب اللايكات** *(مجاني دايمًا)*
@@ -86,9 +101,8 @@ Open the app → **Subscribe** → send us your device number → paste the key 
   9. 🎆 **ألعاب نارية** *(مجانية دايمًا)*: كل هدية بتطلق ألعاب نارية بحجم قيمتها
   10. ⚔ **سكور الفرق**: معركة فريقين بتصميمين
 
-  ➕ **أوفرلايز تانية قريبًا** مع التحديثات التلقائية المجانية.
-
-  **دليل الهدايا بـ11 نوع:** كلاسيك، مساعدين ومخرّبين جنب بعض، مساعدين بس، مخرّبين بس، الاتنين في رابط واحد، الكتابة تحت الصورة، من غير خلفية، على الشمال، مضغوط، هدايا + أحداث، وصفحات تلقائية.
+  11. **أليرتات Firooly**: لقطة أنمي 3D باسم المشاهد
+  12. **GIFs الشكر**: للمتابع الجديد واللي بيكبّس لايكات
 - ⚡ **اتصال تلقائي** أول ما تفتح اللايف.
 - 🗂 **بروفايل لكل لعبة**، استيراد وتصدير ونسخ.
 - 🎁 **دليل الهدايا** بيتحدث أول ما تعدّل البروفايل.
